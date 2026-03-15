@@ -1,0 +1,73 @@
+************** Starting path & Parameters ***************
+Date: Sat Mar 14 23:34:56 EET 2026
+Starting path: C:\Users\Latcu Cristian-Simio\Desktop\CES\src\ro\ces\duplicationdemo
+Search parameters: 
+	Minimum length: 7
+	Maximum line bias: 2
+	Minimum exact chunk: 2
+	Ignore comments: true
+
+
+************** 1 ***************
+
+file: service\InventoryCsvExporter.java, start line: 1, end line: 26
+file: service\OrderCsvExporter.java, start line: 1, end line: 26
+Lines of copied code: 19
+Lines in file: 26
+Duplication chain type: MODIFIED
+Duplication chain Signature: E2.M1.E16
+
+
+
+************** 2 ***************
+
+file: service\InventoryCsvExporter.java, start line: 1, end line: 26
+file: service\SupplierCsvExporter.java, start line: 1, end line: 26
+Lines of copied code: 19
+Lines in file: 26
+Duplication chain type: MODIFIED
+Duplication chain Signature: E2.M1.E16
+
+
+
+************** 3 ***************
+
+file: service\OrderBillingService.java, start line: 1, end line: 26
+file: service\ReturnBillingService.java, start line: 1, end line: 26
+Lines of copied code: 19
+Lines in file: 26
+Duplication chain type: MODIFIED
+Duplication chain Signature: E4.M1.E14
+
+
+
+************** 4 ***************
+
+file: service\OrderBillingService.java, start line: 1, end line: 26
+file: service\SubscriptionBillingService.java, start line: 1, end line: 26
+Lines of copied code: 19
+Lines in file: 26
+Duplication chain type: MODIFIED
+Duplication chain Signature: E4.M1.E14
+
+
+
+************** 5 ***************
+
+file: service\OrderCsvExporter.java, start line: 1, end line: 26
+file: service\SupplierCsvExporter.java, start line: 1, end line: 26
+Lines of copied code: 19
+Lines in file: 26
+Duplication chain type: MODIFIED
+Duplication chain Signature: E2.M1.E16
+
+
+
+************** 6 ***************
+
+file: service\ReturnBillingService.java, start line: 1, end line: 26
+file: service\SubscriptionBillingService.java, start line: 1, end line: 26
+Lines of copied code: 19
+Lines in file: 26
+Duplication chain type: MODIFIED
+Duplication chain Signature: E4.M1.E14

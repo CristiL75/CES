@@ -1,0 +1,46 @@
+A1 - Raport duplicari de cod detectate cu DUDE (iPlasma)
+
+Sistem analizat:
+C:\Users\Latcu Cristian-Simio\Desktop\CES\src\ro\ces\duplicationdemo
+
+Tool si parametri:
+- Tool: DUDE (iPlasma)
+- Minimum length: 7
+- Maximum line bias: 2
+- Minimum exact chunk: 2
+- Ignore comments: true
+
+Rezultate detectie:
+- DUDE a identificat 6 lanturi de duplicare, toate de tip MODIFIED.
+- Fiecare lant are 19 linii copiate din 26 linii fisier.
+
+Duplicare 1 (CSV Exporters):
+- service\InventoryCsvExporter.java (1-26)
+- service\OrderCsvExporter.java (1-26)
+- semnatura: E2.M1.E16
+Refactorizare propusa:
+- Extract Class: CsvExporter comun cu logica export(...) si sanitize(...).
+- Clasele concrete raman doar daca au comportament specific.
+
+Duplicare 2 (CSV Exporters):
+- service\InventoryCsvExporter.java (1-26)
+- service\SupplierCsvExporter.java (1-26)
+- semnatura: E2.M1.E16
+Refactorizare propusa:
+- Pull Up Method intr-o superclasa abstracta (AbstractCsvExporter),
+  pentru eliminarea codului duplicat de serializare CSV.
+
+Duplicare 3 (Billing Services):
+- service\OrderBillingService.java (1-26)
+- service\ReturnBillingService.java (1-26)
+- semnatura: E4.M1.E14
+Refactorizare propusa:
+- Extract Class: BillingCalculator pentru calcul subtotal/discount/shipping/TVA/total.
+- Serviciile pastreaza doar textul specific tipului de factura.
+
+Observatii suplimentare:
+- Duplicarile #4 si #6 confirma aceeasi clasa de clone in billing.
+- Duplicarea #5 confirma a treia pereche in clasa de clone CSV.
+
+Concluzie:
+Cerintele A1 sunt indeplinite: detectie duplicari + propuneri de refactorizare pentru cel putin 3 duplicari.
